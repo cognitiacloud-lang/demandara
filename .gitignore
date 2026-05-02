@@ -1,0 +1,26 @@
+# Per-business runtime data — these are generated, not source
+daily-content/
+seo-daily/
+URGENT-SEO-ALERTS-*.md
+URGENT-WIN-ALERTS-*.md
+URGENT-BRAND-VIOLATION-*.md
+insights-rolling-*.md
+
+# Higgsfield render cache
+higgsfield-outputs/
+*.mp4
+*.mov
+*.webm
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Secrets — never check these in
+.env
+.env.local
+secrets.json
+zapier-tokens.json

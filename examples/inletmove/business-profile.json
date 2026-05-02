@@ -1,0 +1,199 @@
+{
+  "business_id": "inletmove",
+  "business_legal_name": "Inlet Move Co.",
+  "display_name": "Inlet Move",
+  "industry": "local-moving-services",
+  "founded": "2024",
+
+  "geography": {
+    "primary_city": "Vancouver, BC",
+    "service_area": ["Vancouver", "Burnaby", "Surrey", "North Vancouver", "West Vancouver", "Coquitlam", "New Westminster", "Richmond"],
+    "country": "CA",
+    "timezone": "America/Vancouver"
+  },
+
+  "website": {
+    "domain": "inletmove.ca",
+    "platform": "astro-on-vercel",
+    "calculator_url": "inletmove.ca/tools/moving-cost-calculator",
+    "quote_url": "inletmove.ca/quote",
+    "about_url": "inletmove.ca/about",
+    "blog_url": "inletmove.ca/blog"
+  },
+
+  "brand": {
+    "thesis": "The mover that gives you the bill before the move",
+    "wedge": "honesty in pricing — quote = bill",
+    "anchor_data_point": "$485 = real bill last week for 1bd Kits → Burnaby Heights",
+    "primary_color": "#E76F51",
+    "secondary_color": "#FAFAF7",
+    "type_serif": "Fraunces",
+    "type_sans": "Plus Jakarta Sans",
+    "wordmark_treatment": "lowercase 'inlet move.' with rust period",
+    "voice_attributes": ["honest", "specific", "calm", "anti-marketing-speak"]
+  },
+
+  "pricing_facts": {
+    "hourly_rate_cad": 150,
+    "minimum_charge_cad": 300,
+    "overage_cap_target_pct": 4.1,
+    "team_size": "two movers + cargo van"
+  },
+
+  "banned_words": [
+    "affordable",
+    "professional",
+    "reliable",
+    "your trusted",
+    "top-quality",
+    "world-class",
+    "premium",
+    "best-in-class"
+  ],
+
+  "characters": {
+    "amelie": {
+      "name": "Amelie",
+      "platform": "higgsfield",
+      "soul_id": "48b853c7-5c25-42b5-b220-b9210225369f",
+      "persona": "Elegant Serenity Persona — mid-20s Latina, dark wavy hair, calm wise tone",
+      "wardrobe": "cream sweater, soft neutrals"
+    },
+    "theo": {
+      "name": "Theo",
+      "platform": "higgsfield",
+      "soul_id": "0cbf1509-8f3c-40ff-a40d-b74ac031a0ee",
+      "persona": "Charismatic Elegance — mid-30s, beard, calm supportive friend",
+      "wardrobe": "charcoal henley"
+    }
+  },
+
+  "publishers": {
+    "youtube_shorts": {
+      "status": "auto",
+      "channel_id": "default",
+      "made_for_kids": false
+    },
+    "facebook_page": {
+      "status": "auto",
+      "page_id": "1050245698180872",
+      "page_name": "Inlet Move Co."
+    },
+    "instagram_business": {
+      "status": "auto",
+      "ig_user_id": "17841427663081900",
+      "handle": "@inletmove"
+    },
+    "tiktok": {
+      "status": "operator",
+      "handle": "@inletmove",
+      "operator_folder": "daily-content/inletmove/tiktok/"
+    },
+    "linkedin_personal": {
+      "status": "disabled"
+    },
+    "threads": {
+      "status": "disabled"
+    },
+    "x": {
+      "status": "disabled"
+    }
+  },
+
+  "utm_convention": {
+    "campaign_format": "daily_YYYY-MM-DD",
+    "source_per_platform": {
+      "youtube_shorts": "youtube",
+      "facebook_page": "facebook",
+      "instagram_business": "instagram",
+      "tiktok": "tiktok"
+    },
+    "medium_default": "video",
+    "default_landing_url": "inletmove.ca/tools/moving-cost-calculator"
+  },
+
+  "viral_strategy": {
+    "primary_hook_categories": [
+      "specific-number-anchor",
+      "cliffhanger-interrupt-and-reveal",
+      "4th-wall-direct-address",
+      "save-bait-cta",
+      "comment-bait-myth",
+      "before-during-after"
+    ],
+    "anti_ai_tells": [
+      "real skin texture",
+      "real flyaways",
+      "Kodak Portra 400 grain",
+      "documentary realism NOT cinematic AI preset",
+      "real micro-expressions",
+      "visible breathing",
+      "no doll-eyes"
+    ],
+    "preferred_video_length_sec": 15,
+    "preferred_aspect": "9:16",
+    "preferred_models": {
+      "image": "higgsfield-soul-2.0",
+      "video_default": "higgsfield-veo-3.1-lite",
+      "video_premium": "higgsfield-seedance-2.0-std"
+    }
+  },
+
+  "seo_targets": {
+    "primary_keywords": ["vancouver movers", "burnaby movers", "metro vancouver moving", "vancouver moving cost"],
+    "long_tail_keywords": ["1 bedroom moving cost vancouver", "kitsilano to burnaby moving", "transparent moving quotes vancouver"],
+    "competitor_domains": ["youmove.ca", "movinggreen.ca", "ferrymovers.ca"],
+    "snapshot_urls": [
+      "https://inletmove.ca/",
+      "https://inletmove.ca/quote",
+      "https://inletmove.ca/tools/moving-cost-calculator",
+      "https://inletmove.ca/about",
+      "https://inletmove.ca/blog"
+    ],
+    "drift_alert_threshold_score": 5
+  },
+
+  "performance_targets": {
+    "day_30": {
+      "youtube_subs": 100,
+      "instagram_followers": 200,
+      "facebook_likes": 100,
+      "monthly_reach": 25000,
+      "monthly_calculator_clicks": 200,
+      "monthly_quote_starts": 30,
+      "monthly_booked_moves": 5
+    },
+    "day_90": {
+      "youtube_subs": 1000,
+      "instagram_followers": 2000,
+      "facebook_likes": 500,
+      "monthly_reach": 250000,
+      "monthly_calculator_clicks": 2000,
+      "monthly_quote_starts": 300,
+      "monthly_booked_moves": 30
+    },
+    "winning_post_threshold_24h_reach": 5000
+  },
+
+  "budget": {
+    "higgsfield_credits_monthly_cap": 1050,
+    "higgsfield_low_warning_threshold": 200,
+    "zapier_tasks_monthly_cap": 750,
+    "paid_boost_per_winning_post_usd": 50,
+    "_video_policy": "MINIMUM credits. Cheapest model (Veo 3.1 Lite default). One render per day. Never upgrade unless explicit founder override or 🏆 winner amplification.",
+    "_image_policy": "No daily cap. Re-roll liberally until quality bar met. Save every good render to higgsfield-outputs for credit-low day fallback. Cap only when balance < 100 credits."
+  },
+
+  "escalation": {
+    "human_response_window_minutes": 240,
+    "comment_reply_voice": "founder",
+    "weekly_review_day": "monday",
+    "weekly_review_duration_min": 30
+  },
+
+  "future_integrations": {
+    "synthesia": {"enabled": false, "use_for": "spokesperson video on website"},
+    "openclause": {"enabled": false, "use_for": "auto-published privacy/ToS/AI-disclosure"},
+    "chatbot": {"enabled": false, "use_for": "website chatbot in brand voice"}
+  }
+}
